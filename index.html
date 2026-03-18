@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alonzo Torres Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at top right, #727272, #ffffff);
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .navbar {
+            background: rgba(80, 80, 80, 0.7);
+            backdrop-filter: blur(15px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 10%;
+            position: fixed;
+            width: 80%;
+            top: 0;
+            z-index: 1000;
+            height: 70px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        
+
+        .main-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .glass-card {
+            background: rgba(255, 0, 0, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 255, 128, 0.1);
+            padding: 60px 40px;
+            border-radius: 24px;
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            font-size: clamp(2rem, 8vw, 3.5rem);
+            margin: 0 0 30px 0;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+
+        .backButton {
+            display: inline-block;
+            padding: 16px 45px;
+            background: #ffffff;
+            color: #000;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 700;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 20px rgba(48, 241, 30, 0.2);
+        }
+
+        .backButton:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 30px rgba(113, 252, 86, 0.4);
+            background: #ffffff;
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                padding: 0 20px;
+                width: calc(100% - 40px);
+            }
+            .glass-card {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+       
+        <div style="width: 20px;"></div>
+    </nav>
+
+    <main class="main-container">
+        <div class="glass-card">
+            <h1>Curious About Me?</h1>
+            <a href="about.html" class="backButton">See me</a>
+        </div>
+    </main>
+
+</body>
+</html>
